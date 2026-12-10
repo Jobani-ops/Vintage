@@ -1,0 +1,178 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #eee5d5;
+    color: #40352b;
+    font-family: Georgia, serif;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #49382e;
+    padding: 20px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: #f1dfbd;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 25px;
+}
+
+nav a {
+    color: #f1dfbd;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #c99c62;
+}
+
+.hero {
+    height: 450px;
+    background: linear-gradient(
+        rgba(50, 35, 25, 0.45),
+        rgba(50, 35, 25, 0.45)
+    ), url("https://images.unsplash.com/photo-1513519245088-0e12902e5a38");
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-text h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.hero-text p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.button {
+    background-color: #a56c45;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 3px;
+}
+
+.button:hover {
+    background-color: #75482e;
+}
+
+.content {
+    padding: 60px 10%;
+}
+
+.content h2 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 25px;
+    color: #754d35;
+}
+
+.content p {
+    margin-bottom: 15px;
+}
+
+.examples {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.example-card {
+    background-color: #f8f1e6;
+    width: 230px;
+    padding: 15px;
+    text-align: center;
+    border: 1px solid #c9b69b;
+}
+
+.example-card p {
+    font-size: 14px;
+}
+
+.example-image {
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15px;
+    color: white;
+}
+
+.example-image h3 {
+    font-size: 27px;
+}
+
+.art-deco {
+    background-color: #493b32;
+    border: 5px double #c9a45c;
+}
+
+.fifties {
+    background-color: #b65f50;
+}
+
+.seventies {
+    background-color: #a77b43;
+}
+
+.eighties {
+    background-color: #59416e;
+}
+
+.two-thousands {
+    background: linear-gradient(
+        to bottom,
+        #8bd7f0,
+        #276aab
+    );
+    border: 3px solid #b9e9f5;
+    color: white;
+    text-shadow: 2px 2px #24527a;
+    font-family: Arial, sans-serif;
+}
+
+.features {
+    background-color: #dfd0b8;
+}
+
+.features ul {
+    margin-left: 30px;
+}
+
+.features li {
+    margin-bottom: 12px;
+}
+
+footer {
+    background-color: #49382e;
+    color: #f1dfbd;
+    text-align: center;
+    padding: 20px;
+}
